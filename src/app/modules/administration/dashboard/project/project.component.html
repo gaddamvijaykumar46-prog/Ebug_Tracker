@@ -1,0 +1,84 @@
+<section class="container-fluid">
+    <div class="project_filter">
+
+        <nav class="navbar navbar-light bg-light">
+            <form>
+                <div class="filter_types">
+                    <div class="dropdown">
+                        <button class="btn btn-light" type="button" (click)="allProjects()">All Projects </button>
+                    </div>
+                    <div class="dropdown">
+                        <label>Projects:</label>
+                        <select>
+                            <option>Billing</option>
+                            <option>Flyte Booking</option>
+                            <option>E bug</option>
+                            <option>Project4</option>
+                        </select>
+                    </div>
+                    <!-- <div class="dropdown">
+                        <label>Bug Type:</label>
+                        <select>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                            <option>Severe</option>
+                        </select>
+                    </div> -->
+                    <div class="dropdown">
+                        <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+                    </div>
+                    <div class="dropdown">
+                        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+                    </div>
+                </div>
+            </form>
+        </nav>
+    </div>
+    <div class="row projectss" *ngIf="displayprojects">
+        <div class="col-sm-4 mb-2 " *ngFor="let project of projects">
+            <div class="card mt-2">
+                <div class="card-header">
+                     {{project.projectName}}
+                </div>
+                <div class="card-body">
+                    <h4 class="card-title"> Project ID : {{project.projectId}}</h4>
+                    <p class="card-text">{{project.desc}}</p>
+                    <a class="btn btn-outline-dark" (click)="gotoSelectedProject(project.projectId)">Go Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Selected Project Details -->
+    <div *ngIf="selectedProjectDisplay" >
+        <div class="col-sm-12 mb-2 ">
+            <div class="card mt-2">
+                <div class="card-header">{{selectedProject.projectName}}
+                </div>
+                <div class="card-body">
+                    <div>
+                        <p class="card-text">{{selectedProject.desc}}</p>
+                        <hr>
+                    </div>
+                    <div class="tickets">
+                        <div class="col-sm-12 mb-2 ">
+                            <table class="table table-hover">
+
+                                <tbody>
+                                    <tr *ngFor="let tick of selectedProject.tickects">
+                                        <td>
+                                            <i class="bi bi-file-code-fill"  [ngStyle]="{'color': colorrr(tick.status)}"  data-bs-toggle="tooltip" data-bs-placement="top" ></i><span title="{{tick.status}}"> {{tick.ticketId}} </span>
+                                            <p>{{tick.ticket_summary}}</p>
+                                        </td>
+                                       
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

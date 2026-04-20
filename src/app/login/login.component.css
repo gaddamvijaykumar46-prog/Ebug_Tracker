@@ -1,0 +1,53 @@
+
+.container-fluid{
+    display: grid;
+    grid-template-rows: 150px 515px;
+    border: 1px solid var(--bsf-legacy);
+    background-color:ghostwhite;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+ }
+ .header_h2{
+    padding:10px;
+    color: var(--bsf-legacy) ;
+ }
+ .btn-login{
+    background-color: var(--bsf-legacy);border-color: var(--bsf-legacy);
+ }
+ .login{
+    /* border:1px solid blue; */
+    display: flex;
+    justify-content: center;
+
+ }
+ .loginform{
+   padding-top:30px;
+    width:350px;
+    height: 390px;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+ }
+ .form-group{
+    padding:20px
+ }
+ .btn-primary{
+    width:200px;
+    padding-top: 5px;
+ }
+.admin{
+    text-align: center;
+    color:var(--bsf-legacy);
+ }
+ .loginbtn{
+    text-align: center;
+ }
+.sign_up{
+   display: flex;cursor: pointer;
+}
+.offcanvas-header h5{
+   color:var(--bsf-legacy)
+}
+ @media screen and (max-width: 549px) {
+    
+ }

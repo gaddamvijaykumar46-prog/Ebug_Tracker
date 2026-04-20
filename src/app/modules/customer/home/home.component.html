@@ -1,0 +1,29 @@
+<section class="container-fluid">
+
+    <div class="navbarr">
+        <div class="sidebar">
+            <a routerLinkActive="active" [routerLink]="['/app/user/home/dashboard']">Dashboard</a>
+            <a routerLinkActive="active" [routerLink]="['/app/user/home/projects']">Projects</a>
+            <a routerLinkActive="active" [routerLink]="['/app/user/home/tickets']">Tickets</a>
+            <!-- <a routerLinkActive="active" [routerLink]="['/app/user/home/ticketFlow']">Tickets</a> -->
+          </div>
+   
+        <!-- <ul>
+        <li>
+        <button [routerLink]="['/app/admin/home/customer']">customer</button>
+        </li>
+        <li>
+            <button [routerLink]="['/app/admin/home/projects']">projects</button>
+        </li>
+        <li>
+            <button [routerLink]="['/app/admin/home/tickets']">tickets</button>
+        </li>
+        </ul> -->
+    </div>
+    <div class="main_content">
+        <router-outlet></router-outlet>
+    </div>
+   
+    
+    
+</section>

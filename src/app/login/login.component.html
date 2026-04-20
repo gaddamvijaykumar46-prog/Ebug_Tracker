@@ -1,0 +1,63 @@
+<section class="container-fluid">
+    <div class="header">
+        <div class="header_h2">
+            <h2 class="header_h2"><i class="bi bi-bug-fill"></i> Bug Tracker</h2>
+        </div>
+    </div>
+    <div class="login">
+        <div class="loginform">
+            <form [formGroup]="loginForm" class="form">
+                <div class="form-group admin">
+                    <h4><i class="bi bi-bug-fill"></i> User Login </h4>
+                </div>
+                <div class="form-group" id="test">
+                    <input type="text" class="form-control" formControlName="userName" placeholder="Enter Username">
+                </div>
+                <div class="form-group" id="test">
+                    <input type="text" class="form-control" formControlName="password" placeholder="Enter Password">
+                </div>
+                <div class="form-group loginbtn">
+                    <button class="btn btn-primary btn-login" (click)="login(loginForm)">Login
+                    </button>
+                </div>
+                <div class="sign_up">
+                    <p>Don't have an account? </p>&nbsp;
+                    <a class="primary-action" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight"
+                    data-target="#proModal"> Sign Up</a>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title " id="offcanvasRightLabel">Register Here</h5>
+         
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <hr>
+        <div class="offcanvas-body">
+            <form [formGroup]="regForm" (ngSubmit)="onsub(regForm)">
+                <div class="form-group">
+                    <label for="email">Full Name:</label>
+                    <input type="email" class="form-control" id="email" formControlName="email">
+                  </div>
+                <div class="form-group">
+                  <label for="email">Email address:</label>
+                  <input type="email" class="form-control" id="email">
+                </div>
+                <div class="form-group">
+                    <label for="email">User Name:</label>
+                    <input type="email" class="form-control" id="email">
+                  </div>
+                <div class="form-group">
+                  <label for="pwd">Password:</label>
+                  <input type="password" class="form-control" id="pwd">
+                </div>
+                <div class="form-group">
+                <button type="submit" class="btn btn-primary btn-login" >Register</button>
+
+                </div> 
+              </form>
+        </div>
+      </div>
+</section>

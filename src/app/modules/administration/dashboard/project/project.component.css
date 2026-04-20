@@ -1,0 +1,17 @@
+.card-header{
+    background-color: rgb(28, 116, 116);color: white;
+}
+.card-title{
+    color:rgb(17, 78, 78)
+}
+.filter_types {
+    display: flex;
+    justify-items: space-between;
+}
+.dropdown {
+    margin-left: 5px;
+    align-content: space-evenly;
+}
+.dropdown select {
+    margin-left: 2px
+}

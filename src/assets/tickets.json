@@ -1,0 +1,34 @@
+{
+    "allTickets": [
+        {
+            "ticketId": "T-345",
+            "ticketType": "BUG",
+            "IssuePriority": "LOW",
+            "projectId": "PRBLS",
+            "ticket_summary": "Issue in Add function",
+            "assignee": "User123",
+            "status": "Inprogress",
+            "desc": "testing"
+        },
+        {
+            "ticketId": "P-346",
+            "ticketType": "subtask",
+            "IssuePriority": "HIGH",
+            "projectId": "PRBLS",
+            "ticket_summary": "Issue in edit function",
+            "assignee": "User123",
+            "status": "Backlog",
+            "desc": "testing"
+        },
+        {
+            "ticketId": "P-347",
+            "ticketType": "BUG",
+            "projectId": "PRBLS",
+            "IssuePriority": "SEVERE",
+            "ticket_summary": "Issue in delete function",
+            "assignee": "User123",
+            "status": "Completed",
+            "desc": "testing"
+        }
+    ]
+}

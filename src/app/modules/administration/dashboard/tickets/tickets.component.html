@@ -1,0 +1,67 @@
+<section class="container">
+
+    <div class="filter_bar">
+
+        <nav class="navbar navbar-light bg-light">
+            <form>
+                <div class="filter_types">
+                    <div class="dropdown">
+                        <button class="btn btn-light">All Issues </button>
+                    </div>
+                    <div class="dropdown">
+                        <label>Projects:</label>
+                        <select>
+                            <option>Billing</option>
+                            <option>Flyte Booking</option>
+                            <option>E bug</option>
+                            <option>Project4</option>
+                        </select>
+                    </div>
+                    <div class="dropdown">
+                        <label>Issue Type:</label>
+                        <select>
+                            <option>Story</option>
+                            <option>Bug</option>
+                        </select>
+                    </div>
+                    <div class="dropdown">
+                        <label>Bug Type:</label>
+                        <select>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                            <option>Severe</option>
+                        </select>
+                    </div>
+                    <div class="dropdown">
+                        <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+                    </div>
+                    <div class="dropdown">
+                        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+                    </div>
+                </div>
+            </form>
+        </nav>
+    </div>
+    <div class="filtered_data">
+        <div class="filtered_buglist">
+
+            <table class="table table-hover">
+
+                <tbody>
+                    <tr *ngFor="let tick of allTickets">
+                        <td>
+                            <i class="bi bi-file-code-fill" [ngStyle]="{'color': colorrr(tick.status)}"  data-bs-toggle="tooltip" data-bs-placement="top" ></i><span title="{{tick.status}}"> {{tick.ticketId}} </span>
+                            <p>{{tick.ticket_summary}}</p>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+        <div class="filterder_bug">
+
+           
+        </div>
+    </div>
+</section>

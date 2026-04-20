@@ -1,0 +1,106 @@
+<section class="container">
+
+    <div class="filter_bar">
+
+        <nav class="navbar navbar-light bg-light mt-2">
+            <form>
+                <div class="filter_types">
+                    <div class="dropdown">
+                        <button class="btn btn-light">All Issues </button>
+                    </div>
+                    <div class="dropdown">
+                        <label>Projects:</label>
+                        <select>
+                            <option>Billing</option>
+                            <option>Flyte Booking</option>
+                            <option>E bug</option>
+                            <option>Project4</option>
+                        </select>
+                    </div>
+                    <div class="dropdown">
+                        <label>Issue Type:</label>
+                        <select>
+                            <option>Story</option>
+                            <option>Bug</option>
+                        </select>
+                    </div>
+                    <div class="dropdown">
+                        <label>Bug Type:</label>
+                        <select>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                            <option>Severe</option>
+                        </select>
+                    </div>
+                    <div class="dropdown">
+                        <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+                    </div>
+                    <div class="dropdown">
+                        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+                    </div>
+                </div>
+            </form>
+        </nav>
+    </div>
+    <div class="filtered_data mt-2">
+        <div class="filtered_buglist border-right-0">
+
+            <table class="table table-hover">
+
+                <tbody>
+                    <tr *ngFor="let tick of allTickets">
+                        <td (click)="selectedBug(tick.ticketId)">
+                            <i class="bi bi-file-code-fill" [ngStyle]="{'color': colorrr(tick?.status)}"
+                                data-bs-toggle="tooltip" data-bs-placement="top"></i><span title="{{tick?.status}}">
+                                {{tick.ticketId}} </span>
+                            <p>{{tick.ticket_summary}}</p>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+        <div class="filterder_bug">
+            <div class="bug_flow  border-right-0">
+                <form [formGroup]="commentForm">
+                    <div class="m-2">
+                        <p class="bg-light"><span><i class="bi bi-file-code-fill"
+                                    [ngStyle]="{'color': colorrr(selectedBugDetails?.status)}" data-bs-toggle="tooltip"
+                                    data-bs-placement="top"></i></span>{{selectedBugDetails?.ticketId}}</p>
+                        <h4 class="mt-2">{{selectedBugDetails?.ticket_summary}}</h4>
+                        <hr>
+                    </div>
+                    <div class="bug_desc m-2">
+                        <div>
+                            {{selectedBugDetails?.ticket_description}}
+
+                        </div>
+                    </div>
+                    <div>
+                        <quill-editor placeholder="Add comment here" #exampleRTE (created)="onCreate()" formControlName="comment"></quill-editor>
+
+                    </div>
+                    <div>
+                        <button class="btn btn-outline-dark" (click)="addComment()">comment</button>
+
+                    </div>
+                </form>
+            </div>
+            <div class="bug_control  border-left-0">
+                <div class="m-2">
+                    <span>Status: </span>
+                    <!-- <select>
+                        <option>Inprogress</option>
+                    </select> -->
+                    {{ selectedBugDetails?.status}}
+                </div>
+                <div class="m-2">
+                    <span>Assignee: </span>
+                    {{ selectedBugDetails?.assignee}}
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

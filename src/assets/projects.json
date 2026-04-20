@@ -1,0 +1,124 @@
+{
+    "projects": [
+        {
+            "projectId": "PRBISYS",
+            "projectName": "Billing System",
+            "desc": "A billing system, meaning the process of invoicing and billing customers by using billing software, includes automating payment collection, issuing invoices automatically along with payment reminders and tracking",
+            "startDate": "18/04/2026",
+            "endDate": "12/12/2026",
+            "status": "In Progress",
+            "completionPercentage": "23%",
+            "issues": {},
+            "issuePending": [],
+            "issuesInprogress": [],
+            "completedIssues": [],
+            "team": [],
+            "tickects": [
+                {
+                    "ticketId": "PT-345",
+                    "ticketType": "BUG",
+                    "projectId": "PRBISYS",
+                    "ticket_summary": "Issue in Add function",
+                    "assignee": "User123",
+                    "status": "Inprogress"
+                },
+                {
+                    "ticketId": "P-346",
+                    "ticketType": "subtask",
+                    "projectId": "PRBISYS",
+                    "ticket_summary": "Issue in edit function",
+                    "assignee": "User123",
+                    "status": "Backlog"
+                },
+                {
+                    "ticketId": "P-347",
+                    "ticketType": "BUG",
+                    "projectId": "PRBISYS",
+                    "ticket_summary": "Issue in delete function",
+                    "assignee": "User123",
+                    "status": "Completed"
+                }
+            ]
+        },
+        {
+            "projectId": "PRJAIRINDIA",
+            "projectName": "Ticket Booking System",
+            "desc": "A Ticket Booking Software, is the process of Booking and Payment of Tickets  by using Tickets software, includes automating payment collection, issuing invoices automatically along with payment reminders and tracking",
+            "startDate": "21/05/2026",
+            "endDate": "09/10/2026",
+            "status": "In Progress",
+            "completionPercentage": "23%",
+            "issues": {},
+            "issuePending": [],
+            "issuesInprogress": [],
+            "completedIssues": [],
+            "team": [],
+            "tickects": [
+                {
+                    "ticketId": "PT-345",
+                    "ticketType": "BUG",
+                    "projectId": "PRJAIRINDIA",
+                    "ticket_summary": "Issue in Add function",
+                    "assignee": "User123",
+                    "status": "Inprogress"
+                },
+                {
+                    "ticketId": "P-346",
+                    "ticketType": "subtask",
+                    "projectId": "PRJAIRINDIA",
+                    "ticket_summary": "Issue in edit function",
+                    "assignee": "User123",
+                    "status": "Backlog"
+                },
+                {
+                    "ticketId": "P-347",
+                    "ticketType": "BUG",
+                    "projectId": "PRJAIRINDIA",
+                    "ticket_summary": "Issue in delete function",
+                    "assignee": "User123",
+                    "status": "Completed"
+                }
+            ]
+        },
+        {
+            "projectId": "PRJBI",
+            "projectName": "E Bug Tracker",
+            "desc": "E Bug Tool helps teams plan, assign, track, report, and manage work. It brings teams together for everything from agile software development, customer support, start-ups, and enterprises. ",
+            "startDate": "19/05/2026",
+            "endDate": "12/12/2026",
+            "status": "In Progress",
+            "completionPercentage": "23%",
+            "issues": {},
+            "issuePending": [],
+            "issuesInprogress": [],
+            "completedIssues": [],
+            "team": [],
+            "tickects": [
+                {
+                    "ticketId": "PT-345",
+                    "ticketType": "BUG",
+                    "projectId": "PRJBI",
+                    "ticket_summary": "Issue in Add function",
+                    "assignee": "User123",
+                    "status": "Inprogress"
+                },
+                {
+                    "ticketId": "P-346",
+                    "ticketType": "subtask",
+                    "projectId": "PRJBI",
+                    "ticket_summary": "Issue in edit function",
+                    "assignee": "User123",
+                    "status": "Backlog"
+                },
+                {
+                    "ticketId": "P-347",
+                    "ticketType": "BUG",
+                    "projectId": "PRJBI",
+                    "ticket_summary": "Issue in delete function",
+                    "assignee": "User123",
+                    "status": "Completed"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+.searchUser{
+    width: 98%;
+    height: 50px;
+}
+.listTable{
+    width: 98%;
+    height: auto;
+}
+table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+  }
+  
+  td, th {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #dddddd;
+  }
+  .search{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  .search input{
+    width: 99%;
+  }
+  .container-fluid {
+    margin-left: 10px;
+  }

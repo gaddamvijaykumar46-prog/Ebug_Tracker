@@ -1,0 +1,184 @@
+<section class="container-fluid">
+  <div class="dashboard_header">
+    <div>
+      <nav class="navbar navbar-expand-md navbar-dark">
+        <a class="navbar-brand" href="#"><b><i class="bi bi-bug-fill"></i> Bug Tracker</b></a>
+      </nav>
+    </div>
+    <div class="dashboard_btns">
+      <div class="nav_btns">
+        <div>
+          <button class="btn btn-outline-dark" data-toggle="modal" data-target="#issuemodal"
+            *ngIf="loggedUser.userType == 'Admin'" (click)="projectPop('issue')" type="button">+ Create
+            Projects</button>
+        </div>
+        <div>
+          <button class="btn btn-outline-dark" data-target="#addstoryModal" data-toggle="modal"
+            (click)="projectPop('pro')" type="button">+ Create Issue</button>
+        </div>
+        <div>
+          <button class="btn btn-dark" data-toggle="modal" data-target="#addstoryModal" data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" data-target="#proModal"
+            *ngIf="loggedUser.userType == 'Admin'"> Create
+            User</button>
+        </div>
+      </div>
+    </div>
+    <div class="user_logout">
+      <div class="user_logut_icon">
+        <button class="btn btn-outline-dark" (click)="logout()">Logout</button>
+      </div>
+      <div>
+        <button class="btn btn-outline-dark">
+          <i class="bi bi-person-fill"></i>{{loggedUser.fullname}} {{(loggedUser.userType == "Admin")?"(Admin)":""}}
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="modal" tabindex="-1" id="proModal" role="dialog" [ngStyle]="{'display':projectpop}">
+    <div class="modal-dialog" role="document">
+      <form #addProjectform="ngForm" >
+      <div class="modal-content">
+        <div class="modal-header common_backgound_color">
+          <h4 class="modal-title">Add Project Details</h4>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label registration_form_container_input_req_label">Project
+              Name</label>
+            <input type="text" class="form-control" name="proname" ngModel required id="exampleFormControlInput1"
+              placeholder="Entet Project Name here">
+              <!-- <div *ngIf="addProjectform.submitted && !addProjectform.proname.valid">
+                Project name is required
+              </div> -->
+          </div>
+          <div class="mb-3">
+            <label for="exampleFormControlTextarea1"
+              class="form-label registration_form_container_input_req_label">Project Description</label>
+            <textarea name="prodesc" ngModel required class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+          </div>
+
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-dark" (click)="addProject(addProjectform.form)"type="submit" >Add</button>
+          <button class="btn btn-outline-danger" (click)="projectpop='none'">Close</button>
+
+        </div>
+      </div>
+    </form>
+    </div>
+  </div>
+  <div class="modal" tabindex="-1" id="issuemodal" role="dialog" [ngStyle]="{'display':issuepop}">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <form [formGroup]="contactForm">
+        <div class="modal-header common_backgound_color">
+          <h4 class="modal-title">Create an Issue</h4>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label registration_form_container_input_req_label">Project
+              </label>
+            <div>
+              <select id="projectId" name="projectId" class="form-control" formControlName="projectId" >
+                <option>Select Project</option>
+                <option value="{{pro.projectId}}" *ngFor="let pro of projects">{{pro.projectName}}</option>
+              </select>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label registration_form_container_input_req_label">Issue
+              Type</label>
+            <div>
+              <select id="ticketType" name="ticketType"  class="form-control" formControlName="ticketType">
+                <option value="Bug">Bug</option>
+                <!-- <option>Story</option> IssuePriority -->
+              </select>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label registration_form_container_input_req_label">Bug
+              Type</label>
+            <div>
+              <select id="IssuePriority" name="IssuePriority"  class="form-control" formControlName="IssuePriority">
+                <option value="LOW">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="HIGH">High</option>
+                <option value="SEVERE">Severe</option>
+
+              </select>
+            </div>
+          </div>
+          <!-- <div class="mb-3">
+            <label for="exampleFormControlInput1"
+              class="form-label registration_form_container_input_req_label">Name</label>
+            <div>
+              <input type="text">
+            </div>
+          </div> -->
+          <div class="mb-3">
+            <label for="exampleFormControlInput1"
+              class="form-label registration_form_container_input_req_label">Issue Name</label>
+            <div>
+              <input type="text" class="drop-down" id="ticket_summary" name="ticket_summary" formControlName="ticket_summary">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="exampleFormControlTextarea1"
+              class="form-label registration_form_container_input_req_label">Issue Description</label>
+            <textarea class="form-control"id="desc" name="desc" formControlName="desc"rows="3"></textarea>
+          </div>
+
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-dark" (click)="addIssue(contactForm);issuepop='none'">Add</button>
+
+          <button class="btn btn-outline-danger" (click)="issuepop='none'">Close</button>
+
+        </div>
+      </form>
+      </div>
+    </div>
+  </div>
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title " id="offcanvasRightLabel">Create New User</h5>
+
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <hr>
+    <div class="offcanvas-body">
+      <form>
+        <div class="form-group">
+          <label for="email" class="registration_form_container_input_req_label">Full Name</label>
+          <input type="email" class="form-control" id="email">
+        </div>
+        <div class="form-group">
+          <label for="email" class="registration_form_container_input_req_label">User Name</label>
+          <input type="email" class="form-control" id="email">
+        </div>
+        <div class="form-group">
+          <label for="email" class="registration_form_container_input_req_label">User Type</label>
+          <select class="form-control">
+            <option>Admin</option>
+            <option>Staff</option>
+            <option>Customer</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="email" class="registration_form_container_input_req_label">Email address</label>
+          <input type="email" class="form-control" id="email">
+        </div>
+
+        <div class="form-group">
+          <label for="pwd" class="registration_form_container_input_req_label">Password</label>
+          <input type="password" class="form-control" id="pwd">
+        </div>
+        <div class="form-group">
+          <button type="submit" class="btn btn-primary btn-login">Register</button>
+
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

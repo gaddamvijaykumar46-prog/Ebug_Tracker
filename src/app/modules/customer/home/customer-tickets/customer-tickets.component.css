@@ -1,0 +1,68 @@
+.filtered_data {
+    display: grid;
+    grid-template-columns: 25% 75%;
+    border-radius: 5px;
+}
+
+.filter_form {
+    display: flex;
+}
+
+.dropdown {
+    margin-left: 10px;
+    align-content: space-evenly;
+}
+
+.filter_types {
+    display: flex;
+    justify-items: space-between;
+}
+
+.filtered_buglist {
+    border: 1px solid var(--bsf-legacy);
+    ;
+    height: 100%;
+    border-bottom-left-radius: 5px;
+}
+
+.filterder_bug {
+    display: grid;
+    grid-template-columns: 75% 25%;
+    border: 1px solid var(--bsf-legacy);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-left: none;
+}
+.bug_flow{
+border:1px solid var(--bsf-legacy);   border-right: none;
+}
+.bug_control{
+    border:1px solid var(--bsf-legacy);
+    border-left: none;
+
+}
+.dropdown select {
+    margin-left: 2px
+}
+
+option:hover {
+    background-color: var(--bsf-legacy);
+}
+
+option:active {
+    background-color: #198754;
+    color: #fff;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+}
+
+.bi-file-code-fill {
+    color: var(--bsf-legacy);
+}
+
+.navbar {
+    border-radius: 5px;
+}

@@ -1,0 +1,124 @@
+{
+    "users": [
+        {
+            "userType": "Admin",
+            "userName": "admin",
+            "password": "admin",
+            "fullname": "Vijay",
+            "userID": "Vijay678",
+            "add": true,
+            "edit": true,
+            "delete": true,
+            "authorised": true,
+            "authToken": "voaihasohoishoaihfhasfoh",
+            "projects": []
+        },
+        {
+            "userType": "User",
+            "userName": "user",
+            "password": "user",
+            "fullname": "Kumar",
+            "userID": "User7799",
+            "add": true,
+            "edit": false,
+            "delete": false,
+            "authorised": true,
+            "authToken": "sgsgvoaihasohoishoaihfhasfoh",
+            "projects": [
+                {
+                    "projectId": "PRJAIRINDIA",
+                    "projectName": "Ticket Booking System",
+                    "desc": "A Ticket Booking Software, is the process of Booking and Payment of Tickets  by using Tickets software, includes automating payment collection, issuing invoices automatically along with payment reminders and tracking",
+                    "startDate": "21/05/2023",
+                    "endDate": "09/10/2025",
+                    "status": "In Progress",
+                    "completionPercentage": "23%",
+                    "issues": {},
+                    "issuePending": [],
+                    "issuesInprogress": [],
+                    "completedIssues": [],
+                    "team": [],
+                    "tickects": [
+                        {
+                            "ticketId": "FB-72345",
+                            "ticketType": "BUG",
+                            "projectId": "PRJAIRINDIA",
+                            "ticket_summary": "Issue in ticket bookings function flow",
+                            "ticket_description":"When you select flyte booking date ,time then click on search button then available flytes not displaying",
+                            "assignee": "Kumar7799",
+                            "status": "Inprogress",
+                            "comments":[
+                                {"commneted_userID":"User7799","commnet":"Will fix the issue as soon as possible"},
+                                {"commneted_userID":"User7799","commnet":"fixed please retest again and let me know"}
+                            ]
+                        },
+                        {
+                            "ticketId": "FB-72346",
+                            "ticketType": "BUG",
+                            "projectId": "PRJAIRINDIA",
+                            "ticket_summary": "Issue in flyte timings table",
+                            "ticket_description":"When you select flyte booking date ,time then click on search button then available flytes not displaying",
+                            "assignee": "Kumar7799",
+                            "status": "Inprogress",
+                            "comments":[]
+                        },
+                        {
+                            "ticketId": "FB-72347",
+                            "ticketType": "BUG",
+                            "projectId": "PRJAIRINDIA",
+                            "ticket_summary": "flyte booking displaying wrong",
+                            "ticket_description":"When you select flyte booking date ,time then click on search button then available flytes not displaying",
+                            "assignee": "Kumar7799",
+                            "status": "Backlog",
+                            "comments":[]
+
+                        }
+                    ]
+                }
+            ],
+            "tickects": [
+                {
+                    "ticketId": "FB-345",
+                    "ticketType": "BUG",
+                    "projectId": "PRJAIRINDIA",
+                    "ticket_summary": "Issue in ticket bookings function flow",
+                    "ticket_description":"When you select flyte booking date ,time then click on search button then available flytes not displaying",
+                    "assignee": "Kumar7799",
+                    "status": "Inprogress",
+                    "comments":[]
+                },
+                {
+                    "ticketId": "FB-346",
+                    "ticketType": "BUG",
+                    "projectId": "PRJAIRINDIA",
+                    "ticket_summary": "Issue in flyte timings table",
+                    "ticket_description":"When you select flyte booking date ,time then click on search button then available flytes not displaying",
+                    "assignee": "Kumar7799",
+                    "status": "Inprogress",
+                    "comments":[]
+                },
+                {
+                    "ticketId": "FB-347",
+                    "ticketType": "BUG",
+                    "projectId": "PRJAIRINDIA",
+                    "ticket_summary": "flyte booking displaying wrong",
+                    "ticket_description":"When you select flyte booking date ,time then click on search button then available flytes not displaying",
+                    "assignee": "Kumar7799",
+                    "status": "Backlog",
+                    "comments":[]
+                }
+            ]
+        },
+        {
+            "userType": "Staff",
+            "userName": "staff",
+            "password": "staff",
+            "fullname": "Vijay Kumar",
+            "add": true,
+            "edit": true,
+            "delete": true,
+            "authorised": true,
+            "authToken": "gsdrtsvoaihasohoishoaihfhasfoh"
+        }
+    ]
+}

@@ -1,0 +1,102 @@
+<section class="container-fluid">
+    <div class="dashboard_header">
+        <div>
+            <nav class="navbar navbar-expand-md navbar-light">
+                <a class="navbar-brand" href="#"><b><i class="bi bi-bug-fill"></i> Bug Tracker</b></a>
+              </nav>
+        </div>
+        <div class="dashboard_btns">
+            <div class="nav_btns">
+                <div >
+                    <button class="btn btn-outline-dark"   data-target="#addstoryModal" data-toggle="modal"  (click)="projectPop('issue')"
+                    type="button">+ Create Issue</button>
+                </div>
+                <div>
+                    <button class="btn btn-outline-dark"  data-toggle="modal"
+                    data-target="#addstoryModal" >+ Create vijay</button>
+                </div>
+                <div>
+                    <button class="btn btn-dark"   data-toggle="modal"
+                   data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight"
+                    data-target="#proModal"> Create User</button>
+                </div>
+            </div>
+        </div>
+        <div class="user_logout"> 
+            <div class="user_logut_icon">
+                <button class="btn btn-outline-dark" >Logout</button>
+            </div>
+            <div >
+              <button class="btn btn-outline-dark"> 
+               <i class="bi bi-person-fill"></i>Admin
+              </button> </div>
+        </div>
+    </div>
+    <!-- <hr> -->
+    <!-- <div class="dashboard">
+        <router-outlet></router-outlet>
+    </div> -->
+    <div class="modal" tabindex="-1" id="proModal" role="dialog" [ngStyle]="{'display':projectpop}">
+      <div class="modal-dialog" role="document">
+          <div class="modal-content">
+              <div class="modal-header">
+                  <h4 class="modal-title">Add Project Details</h4>
+              </div>
+              <div class="modal-body">
+                <div class="mb-3">
+                  <label for="exampleFormControlInput1" class="form-label">Project Name</label>
+                  <input type="input" class="form-control" id="exampleFormControlInput1" placeholder="Entet Project Name here">
+                </div>
+                <div class="mb-3">
+                  <label for="exampleFormControlTextarea1" class="form-label">Project Description</label>
+                  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                </div>
+                
+              </div>
+              <div class="modal-footer">
+                    <button class="btn btn-outline-dark" (click)="projectpop='none'">Add</button>
+
+                      <button class="btn btn-outline-danger" (click)="projectpop='none'">Close</button>
+                     
+              </div>
+          </div>
+      </div>
+  </div>
+  <!-- issue popup -->
+  <div class="modal" tabindex="-1" id="proModal" role="dialog" [ngStyle]="{'display':issuePopup}">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">Add Project Details</h4>
+            </div>
+            <div class="modal-body">
+              <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label">Project Name</label>
+                <input type="input" class="form-control" id="exampleFormControlInput1" placeholder="Entet Project Name here">
+              </div>
+              <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label">Project Description</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+              </div>
+              
+            </div>
+            <div class="modal-footer">
+                  <button class="btn btn-outline-dark" (click)="projectpop='none'">Add</button>
+
+                    <button class="btn btn-outline-danger" (click)="projectpop='none'">Close</button>
+                   
+            </div>
+        </div>
+    </div>
+</div>
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasRightLabel">Offcanvas right</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      ...
+    </div>
+  </div>
+</section>
+

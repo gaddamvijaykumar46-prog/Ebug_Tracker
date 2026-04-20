@@ -1,0 +1,33 @@
+.card-header{
+    background-color: rgb(28, 116, 116);color: white;
+}
+.card-title{
+    color:rgb(17, 78, 78)
+}
+.filter_types {
+    display: flex;
+    justify-items: space-between;
+}
+.dropdown {
+    margin-left: 5px;
+    align-content: space-evenly;
+}
+.dropdown select {
+    margin-left: 2px
+}
+.tickets_status ul{
+    display: flex;
+    list-style-type: none;
+
+}
+.tickets_status ul li{
+   margin-left:8px
+
+}
+.ticket_labels{
+    color: rgb(17, 78, 78);
+    font-weight: bold;
+}
+.card-body{
+    background-color:  #deebff
+}

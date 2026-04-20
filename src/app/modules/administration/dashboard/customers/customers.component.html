@@ -1,0 +1,59 @@
+<section>
+    <div class="container-fluid mt-2">
+        <h4>Users List</h4>
+    </div>
+    <div class="container-fluid searchUser">
+        <form [formGroup]="searchForm">
+            <div class="search">
+                <input type="text" placeholder="Search UserName Here" (keyup)="search(searchForm.value)" formControlName="search" id="search">
+            </div>
+        </form>
+    </div>
+    <div class="container-fluid listTable mt-1">
+        <div class="list">
+            <table>
+                <tr>
+                    <th>User Name</th>
+                    <th>User Type</th>
+                    <th>Password</th>
+                    <th>User ID</th>
+                    <th>Full Name</th>
+                    <th>Edit</th>
+                    <th>Delete</th>
+                    <th>Previlized</th>
+                    <th>Action</th>
+                </tr>
+                <tr *ngFor="let list of userMain">
+                    <td>
+                        {{list.userName}}
+                    </td>
+                    <td>
+                        {{list.userType}}
+                    </td>
+                    <td>
+                        {{list.password}}
+                    </td>
+                    <td>
+                        {{list.userID}}
+                    </td>
+                    <td>
+                        {{list.fullname}}
+                    </td>
+                    <td>
+                        {{list.edit}}
+                    </td>
+                    <td>
+                        {{list.delete}}
+                    </td>
+                    <td>
+                        {{list.authorised}}
+                    </td>
+                    <td>
+                        <i  class="bi bi-pencil-square"></i>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </div>
+</section>
